@@ -1,0 +1,132 @@
+.main{
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+.form{
+    width: 50%;
+    height: auto;
+    padding: 20px;
+    border-right: 3px solid white;
+}
+
+h2{
+    color: white;
+}
+
+.text{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,textarea{
+    padding: 10px;
+    font-size: 18px;
+    border: 2px solid white;
+    outline: none;
+    border-radius: 5px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+
+textarea{
+    resize: none;
+}
+
+.btn{
+    font-size: 17px;
+    padding: 9px 15px;
+    width: 100px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn:active{
+    transform: scale(0.9);
+}
+
+.storegbox1{
+    width: 50%;
+    height: 100vh;
+    border-left: 3px solid white;
+}
+
+h3{
+    font-size: 22px;
+    color: white;
+    margin: 20px;
+}
+
+.boxes1{
+    height: 91vh;
+    margin: 20px;
+    gap: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: start;
+    overflow:auto;
+    flex-shrink: 0;
+}
+
+.boxes1::-webkit-scrollbar{
+    display: none;
+}
+
+
+.box1{
+    width: 154px;
+    height: 190px;
+    background: url(https://static.vecteezy.com/system/resources/thumbnails/010/793/873/small/a-lined-note-paper-covered-with-transparent-tape-on-a-yellow-background-with-a-white-checkered-pattern-free-png.png);
+    background-size: 185px;
+    background-position-x:-10px;
+    background-position-y:-9px;
+    overflow:auto;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    padding: 20px 0 0 15px;
+}
+
+.box1 .boxTitle1{
+    width: 135px;
+    height: 30px;
+    word-wrap: break-word;
+    overflow: hidden;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration:underline;
+    margin-bottom: 5px;
+}
+
+.box1 .boxDetails1{
+    width: 135px;
+    height: 145px;
+    font-size: 17px;
+    word-wrap: break-word;
+    overflow:auto;
+}
+
+.box1::-webkit-scrollbar{
+    display: none;
+}
+.box1 .boxDetails1::-webkit-scrollbar{
+    display: none;
+}
+
+
+@media (max-width: 1000px) {
+    .main{
+        display: flex;
+        flex-direction: column;
+    }
+    .form{
+        width: 100vw;
+        border: none;
+    }
+    .storegbox1{
+        border: none;
+        width: 100vw;
+    }
+}
